@@ -1,6 +1,6 @@
 # MCSMT (Minecraft Server Manage Tool)
 
-[中文](zh%E2%80%90home)
+[中文](https://github.com/ECSDevs/MCSMT/wiki/%E4%B8%BB%E9%A1%B5)
 
 ## Operation mode
 
