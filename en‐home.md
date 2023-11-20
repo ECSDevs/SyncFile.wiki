@@ -1,6 +1,6 @@
 # MCSMT (Minecraft Server Manage Tool)
 
-[中文](zh-home)
+[中文](zh%E2%80%90home)
 
 ## Operation mode
 
