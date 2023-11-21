@@ -1,4 +1,5 @@
 - [English](https://github.com/ECSDevs/MCSMT/wiki)
+  - [Server configuration](https://github.com/ECSDevs/MCSMT/wiki/Advanced-server-usage)
 - [中文](https://github.com/ECSDevs/MCSMT/wiki/%E4%B8%BB%E9%A1%B5)
   - [服务端配置文件](https://github.com/ECSDevs/MCSMT/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E9%AB%98%E7%BA%A7%E7%94%A8%E6%B3%95)
   - [客户端配置文件](https://github.com/ECSDevs/MCSMT/wiki/%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)
