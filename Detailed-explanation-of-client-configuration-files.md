@@ -30,4 +30,4 @@ Definition:
 |`dns`|DNS server used for DNS resolution|String|DNS server domain name/IP available for DoH|`223.5.5.5`|No|None|
 |`useDNS`|Whether to use built-in DoH parsing|Boolean|`true` (enabled) or `false` (disabled)|`false`|no|Preview function|
 |`deleteFileNotFoundInServer`|Whether to delete files not found in the server index|Boolean|`true` (enabled) or `false` (disabled)|`true`|No|Anti-cheating|
-|`deleteUnMatched`|Whether to delete unmatched files|Boolean|`true` (enabled) or `false` (disabled)|`true`|No|Generally enabled, anti-cheating + update allowed + anti-bug, if disabled, ` deleteFileNotFoundInServer` will also be disabled |
+|`deleteUnMatched`|Whether to delete unmatched files|Boolean|`true` (enabled) or `false` (disabled)|`true`|No|Generally enabled, anti-cheating + update allowed + anti-bug, if disabled, `deleteFileNotFoundInServer` will also be disabled |
