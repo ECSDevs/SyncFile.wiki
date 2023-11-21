@@ -67,7 +67,7 @@ Items are a list, contained within the body. There are four values in the entry,
 The following is the explanation, valid value, and default value corresponding to the value of the entry.
 
 | Subscript | Definition | Type | Valid values | Default values |
-|------|----------|------------|------------------ -----------------------|---------|
+|------|----------|------------|------------------|-----------------------|
 | 0 | Resource path | String | Valid folder path | None, required |
 | 1 | Allowed suffix | String list | File suffix, without dot, does not support wildcards, does not support regular expressions | None, required |
 | 2 | Destination path | String | Valid folder path | None, required |
